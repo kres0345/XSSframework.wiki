@@ -1,5 +1,5 @@
 ### Basics
-Payloads simply are the JavaScript code to use in the XSS.
+Payloads simply are the JavaScript code to be inserted into a Method.
 
 ### Creating a custom payload
 ##### NOTE: you can change `example` with anything.
