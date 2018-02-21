@@ -1,4 +1,5 @@
-### How to install XSSframework on Windows (10):
+### How to install XSSframework on Windows:
+- Download `Python 3`. `Python 2` should work too(unsure).
 - Clone git.
 - Open `XSSframework.py`.
 
